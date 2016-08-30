@@ -1,6 +1,6 @@
 To perform the audit, I plotted the result against each parameter singularly and analysed with the naked eye the results. I think this is a very good method to have a quick idea of what is going on inside: it is not too hard to see patterns, like in the age or in the number of employees; a more quantitative analysis will maybe be useful to fine-tune the model, sure, but what I have done sounded like a valid first step.
 
-## Algorithm
+## Procedure
 * I divided the columns in numeric and categorical.
 * For every numerical value, I created a table with a single variable in the rows and the probability of the outputs in the columns. I then plotted the numerical results separately for every numerical parameter. 
     * The age has some sort of a gaussian dependence. I then created a gaussian variable to transform its dependence in linear.
