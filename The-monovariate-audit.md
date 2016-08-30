@@ -7,4 +7,4 @@ To perform the audit, I plotted the result against each parameter singularly and
     * The number of employees has a linear or maybe a square root dependence (it is hard to tell, since there are just six points). For sake of simplicity, I started with a linear model.
     * The number of working week has a linear dependence.
     * Some parameters have no logical prediction value on the result and should thus be excluded a priori, for example the year: 1994 and 1995 are close enough to assume that inflation has no sensible effect on the results, at this level of precision
-* * The rest of the parameters have apparently a lower predicting value on the probability of saving more than USD 50000 and are thus excluded from the first model.
+    * The rest of the parameters have apparently a lower predicting value on the probability of saving more than USD 50000 and are thus excluded from the first model.
