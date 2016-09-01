@@ -8,6 +8,8 @@ To perform the audit, I plotted the result against each parameter singularly and
     * The number of working week has a linear dependence.
     * Some parameters have no logical prediction value on the result and should thus be excluded a priori, for example the year: 1994 and 1995 are close enough to assume that inflation has no sensible effect on the results, at this level of precision
     * The rest of the parameters have apparently a lower predicting value on the probability of saving more than USD 50000 and are thus excluded from the first model.
-* For every categorical parameter, I have done a similar analysis. Differently from the numerical parameters, there are some fields with NA values. I have analysed if the information in this field is important for the result plotting how they influence the probability of being rich. 
+* For every categorical parameter, I have done a similar analysis. Differently from the numerical parameters, there are some fields with NA values which can cause trouble with some types of model. I have analysed if the information in this field is important for the result plotting how they influence the probability of being rich. 
     * It seems that all the fields starting with MIG (migration) influence very little the result; I then excluded them from the model altogether. 
     * The fields starting PE (that regard the birthplace) seem to have a larger influence; however, around 90% of the population in the census fall in the same bin, United States. At first order I decided to ignore these fields as well.
+
+The results of this audit are used to give an idea on what is the most important information and what can be disregarded. This is very important from a theoretical point of view to better understand the problem and from a applicative point of view to reduce the complexity of some algorithms like neural networks, logistic regression etc which are very demanding.
