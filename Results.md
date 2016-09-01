@@ -6,7 +6,7 @@ This are the results of the fit, FL(T) = F-score on the learn (test) set:
 * rpart: FL = 0.506, FT = 0.512
 * C50: FL = 0.582, FT = 0.539
 * randomForest: FL = 0.147, FT = 0.116
-* logistic regression, all non-NAs variables: FL = 0.529, FT = 0.529
+* logistic regression, all non-NAs variables: FL = 0.512, FT = 0.511
 * logistic regression, chosen variables: FL = 0.458, FT = 0.276
 * neural network: it was too slow.
 
