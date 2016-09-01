@@ -14,3 +14,5 @@ To perform the audit, I plotted the result against each parameter singularly and
 * One should be careful with the instance weighting: I have included it in the audit, even if the results seem not to change a lot in this case.
 
 The results of this audit are used to give an idea on what is the most important information and what can be disregarded. This is very important from a theoretical point of view to better understand the problem and from a applicative point of view to reduce the complexity of some algorithms like neural networks, logistic regression etc which are very demanding.
+
+![AMJOCC](https://github.com/giamic/dataiku/blob/master/P%2B_AMJOCC.png)
