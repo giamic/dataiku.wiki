@@ -2,7 +2,7 @@ For studying the goodness of fit of the various models I have used the F-score, 
 F = 2TP / (2TP+FP+FN)
 where TP are true positives, FP false positives, FN false negatives, and TN true negatives (not used for the F-score). In this situation, I think it is a better measure then the accuracy (TP+TN/all): since the result is positive in just 6.2% of cases, an algorithm that predicts always negative will have a 93.8% accuracy but a 0 F-score. Therefore, the F-score is a better measure, for we wouldn't consider such an algorithm a good one.
 
-This are the results of the fit, FL(T) = F-score on the learn (test) set:
+These are the results of the fit, where FL(T) = F-score on the learn (test) set:
 * rpart: FL = 0.506, FT = 0.512
 * C50: FL = 0.582, FT = 0.539
 * randomForest: FL = 0.147, FT = 0.116
